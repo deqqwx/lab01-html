@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Мій перший мінісайт на HTML5: структура документа, контент, таблиця, форма та медіа. Тут зібрані базові приклади тегів." />
+  <title>Мій перший HTML-сайт</title>
+
+  <!-- Бонус (опційно): скрипт для кнопки -->
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="./index.html">Головна</a>
+      <a href="./pages/about.html">Про мене</a>
+      <a href="./pages/contact.html">Контакти</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Мій перший HTML-сайт — Євтушенко Дмитро</h1>
+
+    <h2>Короткий опис</h2>
+    <p>
+      Це навчальна сторінка, де я треную базову структуру HTML-документа та роботу з контентом.
+      Тут є <strong>семантичні блоки</strong>, списки, таблиця та приклади форматування тексту.
+    </p>
+    <p>
+      Я використовую теги для створення читабельного контенту та роблю навігацію між сторінками.
+      Також показую приклад <em>виділення важливих фрагментів</em>.
+    </p>
+
+    <h2>Що тут є</h2>
+    <p>Нижче — приклади елементів, які вивчаються на практичній роботі.</p>
+
+    <ul>
+      <li>Заголовки та абзаци</li>
+      <li>Списки (ul, ol)</li>
+      <li>Зображення (img)</li>
+      <li>Таблиця (table)</li>
+    </ul>
+
+    <ol>
+      <li>Створити структуру проєкту</li>
+      <li>Зробити 3 сторінки з навігацією</li>
+      <li>Додати форму та медіа</li>
+      <li>Перевірити в браузері</li>
+    </ol>
+
+    <figure>
+      <img
+  src="./assets/img/myphoto.jpg"
+  alt="Фото Дмитра Євтушенка"
+  width="300"
+  height="400"
+/>
+      <figcaption>Рис. 1 — Приклад зображення (assets/img/photo.jpg)</figcaption>
+    </figure>
+
+    <h2>Таблиця: Розклад навчання</h2>
+    <table>
+      <caption>Розклад навчання на тиждень (приклад)</caption>
+      <thead>
+        <tr>
+          <th scope="col">День</th>
+          <th scope="col">Предмет</th>
+          <th scope="col">Час</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Понеділок</td>
+          <td>Web-програмування</td>
+          <td>10:00–11:30</td>
+        </tr>
+        <tr>
+          <td>Середа</td>
+          <td>Front-end</td>
+          <td>12:00–13:30</td>
+        </tr>
+        <tr>
+          <td>П’ятниця</td>
+          <td>Практика HTML</td>
+          <td>14:00–15:30</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Бонус (опційно): кнопка для JS -->
+    <p>
+      <button type="button">Натисни мене</button>
+    </p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Євтушенко Дмитро</p>
+  </footer>
+</body>
+</html>
